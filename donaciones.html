@@ -26,6 +26,7 @@
   <section>
     <div class="wrap">
       <div class="galeria-donaciones" id="galeria-labor"></div>
+      <figure class="video-labor reveal" id="video-labor" hidden></figure>
     </div>
   </section>
 </main>
@@ -46,6 +47,11 @@
     const vaciar = () => img.outerHTML = fotoVacia;
     if (img.complete && img.naturalWidth === 0) vaciar(); else img.addEventListener("error", vaciar);
   });
+  if (VIDEO_LABOR.video) {
+    const v = $("video-labor");
+    v.innerHTML = `<video src="${esc(VIDEO_LABOR.video)}" poster="${esc(VIDEO_LABOR.poster)}" autoplay muted loop playsinline preload="metadata" aria-label="Video: ${esc(VIDEO_LABOR.pie)}"></video><figcaption>${esc(VIDEO_LABOR.pie)}</figcaption>`;
+    v.hidden = false;
+  }
   animarEntradas();
 </script>
 </body>

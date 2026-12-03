@@ -36,10 +36,14 @@ const MENU = [
 ];
 
 // Puntos físicos.
+// direccion: la dirección exacta. Se muestra con un botón "Cómo llegar" que abre Google Maps.
+// mapa: (opcional) lo que se busca en Google Maps si no hay dirección exacta.
 const PUNTOS = [
-  { nombre: "Parque del Ingenio", horario: "9:30 a. m. a 1:30 a. m., sábados y domingos", detalle: "" },
-  { nombre: "Estadio Pascual Guerrero", horario: "9:30 a. m. a 1:30 a. m., sábados y domingos", detalle: "" }
+  { nombre: "El Limonar", direccion: "Carrera 66a # 11-71", horario: "9:00 a. m. a 2:00 p. m., sábados", detalle: "" },
+  { nombre: "Piscinas Alberto Galindo", mapa: "Piscinas Olímpicas Alberto Galindo", horario: "9:00 a. m. a 2:00 p. m., sábados", detalle: "" },
+  { nombre: "Parque del Ingenio", direccion: "Carrera 83 con Calle 14", horario: "9:00 a. m. a 2:00 p. m., domingos", detalle: "Por el semáforo." }
 ];
+const DOMIS_FINDE = "Sábados y domingos hacemos domicilios hasta las 4:00 p. m.";
 
 // Universidades donde venden.
 const UNIVERSIDADES = [
@@ -47,11 +51,34 @@ const UNIVERSIDADES = [
   "Bellas Artes", "ICESI", "Javeriana"
 ];
 
+// Los dos botones de la página de universidades.
+const UNIVERSIDADES_BOTONES = {
+  vender: {
+    titulo: "¿Y tú dónde quieres vender?",
+    texto: "Sé parte del Cartel de las Donas.",
+    boton: "Quiero vender"
+  },
+  domi: {
+    titulo: "Domi en la U",
+    texto: "Escríbenos y te decimos qué día vendemos en tu universidad.",
+    boton: "Escríbenos",
+    mensaje: "Hola, ¿qué día venden en mi universidad? Estudio en: "
+  }
+};
+
 // Únete al Cartel.
 const UNETE = {
   titulo: "Únete al Cartel",
-  texto: "¿Quieres ayudarnos a vender? Escríbenos y te contamos cómo sumarte.",
-  mensaje: "Hola, me interesa unirme al Cártel de las Donas y ayudar a vender.",
+  texto: "¿Quieres emprender y no sabes cómo empezar? Sé parte del Cartel de las Donas. ¡Escríbenos!",
+  // Viñetas (tomadas del volante "¿Quieres generar ingresos?").
+  puntos: [
+    "Emprende mientras estudias",
+    "Donas frescas e irresistibles",
+    "No necesitas experiencia: te enseñamos cómo vender",
+    "Tú eliges tu horario",
+    "Fácil, rápido y rentable"
+  ],
+  mensaje: "Hola, quiero emprender y ser parte del Cartel de las Donas.",
   pendiente: "" // si hay algo por confirmar, escríbelo aquí como "[PENDIENTE: ...]"
 };
 
@@ -69,15 +96,19 @@ const LABOR = {
 // que muestren la situación de alguien de forma humillante. Mejor manos, cajas, donas.
 // Mientras una foto no exista, se ve un recuadro con el aviso de pendiente.
 const FOTOS_LABOR = [
-  { img: "img/donacion-1.jpg", pie: "Cajas listas para compartir" },
-  { img: "img/donacion-2.jpg", pie: "Hechas con el mismo cariño" },
-  { img: "img/donacion-3.jpg", pie: "Gracias a quienes se suman" }
+  { img: "img/donacion-1.jpg", pie: "Dona donas, con mucho amor" },
+  { img: "img/donacion-2.jpg", pie: "Una caja llena para compartir" },
+  { img: "img/donacion-3.jpg", pie: "Algo dulce para cada uno" }
 ];
+// Video corto de la labor (sin sonido). Deja video: "" para no mostrarlo.
+const VIDEO_LABOR = { video: "img/labor-video.mp4", poster: "img/labor-video.jpg", pie: "Una tarde de donas compartidas" };
 const AVISO_FOTOS_LABOR = "[PENDIENTE: fotos de la labor]";
 
 // Donas por sabor. Para poner la foto de un sabor, agrégala en FOTOS, por ejemplo: Arequipe: "img/arequipe.jpg".
 const FOTOS = {
   Arequipe: "img/arequipe.jpg",
+  Chantilly: "img/chantilly.jpg",
+  Chocobruce: "img/chocobruce.jpg",
   Chocochantilly: "img/chocochantilly.jpg",
   Chocolate: "img/chocolate.jpg",
   "ChocoManí": "img/chocomani.jpg",
