@@ -73,10 +73,12 @@ const LABOR = {
 // que muestren la situación de alguien de forma humillante. Mejor manos, cajas, donas.
 // Mientras una foto no exista, se ve un recuadro con el aviso de pendiente.
 const FOTOS_LABOR = [
-  { img: "img/donacion-1.jpg", pie: "Cajas listas para compartir" },
-  { img: "img/donacion-2.jpg", pie: "Hechas con el mismo cariño" },
-  { img: "img/donacion-3.jpg", pie: "Gracias a quienes se suman" }
+  { img: "img/donacion-1.jpg", pie: "Dona donas, con mucho amor" },
+  { img: "img/donacion-2.jpg", pie: "Una caja llena para compartir" },
+  { img: "img/donacion-3.jpg", pie: "Algo dulce para cada uno" }
 ];
+// Video corto de la labor (sin sonido). Deja video: "" para no mostrarlo.
+const VIDEO_LABOR = { video: "img/labor-video.mp4", poster: "img/labor-video.jpg", pie: "Una tarde de donas compartidas" };
 const AVISO_FOTOS_LABOR = "[PENDIENTE: fotos de la labor]";
 
 // Donas por sabor. Para poner la foto de un sabor, agrégala en FOTOS, por ejemplo: Arequipe: "img/arequipe.jpg".

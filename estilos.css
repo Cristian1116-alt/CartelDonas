@@ -284,6 +284,9 @@ h2 { font-size: clamp(2.2rem, 5.5vw, 3.4rem); }
 .galeria-donaciones figure:hover { transform: rotate(0) translateY(-4px); }
 .galeria-donaciones img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
 .galeria-donaciones figcaption { padding: 10px 4px 12px; font-weight: 800; text-align: center; }
+.video-labor { margin: 40px auto 0; max-width: 760px; background: #fff; border: 3px solid var(--negro); border-radius: 18px; padding: 10px 10px 0; box-shadow: 5px 5px 0 var(--rosa); }
+.video-labor video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: var(--negro); }
+.video-labor figcaption { padding: 10px 4px 12px; font-weight: 800; text-align: center; }
 .foto-vacia { aspect-ratio: 4 / 3; display: grid; place-items: center; padding: 12px; text-align: center; border-radius: 10px; border: 2px dashed var(--negro); background: repeating-linear-gradient(45deg, #fff 0 14px, var(--rosa-suave) 14px 28px); }
 
 /* Puntos físicos y universidades */
