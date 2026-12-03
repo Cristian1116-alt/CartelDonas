@@ -78,6 +78,8 @@ const AVISO_FOTOS_LABOR = "[PENDIENTE: fotos de la labor]";
 // Donas por sabor. Para poner la foto de un sabor, agrégala en FOTOS, por ejemplo: Arequipe: "img/arequipe.jpg".
 const FOTOS = {
   Arequipe: "img/arequipe.jpg",
+  Chantilly: "img/chantilly.jpg",
+  Chocobruce: "img/chocobruce.jpg",
   Chocochantilly: "img/chocochantilly.jpg",
   Chocolate: "img/chocolate.jpg",
   "ChocoManí": "img/chocomani.jpg",
