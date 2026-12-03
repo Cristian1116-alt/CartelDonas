@@ -40,7 +40,7 @@ const MENU = [
 // mapa: (opcional) lo que se busca en Google Maps si no hay dirección exacta.
 const PUNTOS = [
   { nombre: "El Limonar", direccion: "Carrera 66a # 11-71", horario: "9:00 a. m. a 2:00 p. m., sábados", detalle: "" },
-  { nombre: "Piscinas del Estadio", mapa: "Piscinas del Estadio Pascual Guerrero", horario: "9:00 a. m. a 2:00 p. m., sábados", detalle: "" },
+  { nombre: "Piscinas Alberto Galindo", mapa: "Piscinas Olímpicas Alberto Galindo", horario: "9:00 a. m. a 2:00 p. m., sábados", detalle: "" },
   { nombre: "Parque del Ingenio", direccion: "Carrera 83 con Calle 14", horario: "9:00 a. m. a 2:00 p. m., domingos", detalle: "Por el semáforo." }
 ];
 const DOMIS_FINDE = "Sábados y domingos hacemos domicilios hasta las 4:00 p. m.";
